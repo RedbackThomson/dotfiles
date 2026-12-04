@@ -129,6 +129,7 @@
 
         "macpacker" # Archive package manager for macOS
         "vorssaint" # Multi-tool in menu bar
+        "finicky" # Customize browser behavior
 
         # Terminals
         "ghostty"
