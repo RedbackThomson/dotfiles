@@ -33,6 +33,7 @@ in {
           ".claude"
           ".direnv"
           ".envrc"
+          ".inbox"
           "CLAUDE.local.md"
         ];
 
