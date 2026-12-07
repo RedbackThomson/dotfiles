@@ -36,6 +36,7 @@
   xdg.configFile."kubeconfigs/ops.yaml".source = ./kubeswitch/ops.yaml;
   home.file.".kube/switch-config.yaml".source = ./kubeswitch/switch-config.yaml;
   home.file."scripts".source = ./scripts;
+  home.file.".finicky.js".source = ./finicky.js;
 
   # Pull from upstream, push to the fork: feature branches stay untracked until
   # their first push, which then tracks origin/<branch> via push.autoSetupRemote.
