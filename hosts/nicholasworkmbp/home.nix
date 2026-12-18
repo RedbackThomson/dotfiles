@@ -61,6 +61,15 @@
 
     ngrok
 
+    # Pinned to the Coder server's version; nixpkgs lags behind it.
+    (coder.overrideAttrs (finalAttrs: _: {
+      version = "2.39.5";
+      src = fetchurl {
+        url = "https://github.com/coder/coder/releases/download/v${finalAttrs.version}/coder_${finalAttrs.version}_darwin_arm64.zip";
+        hash = "sha256-mxT/f0UqsEneDjTTgmwwHbgVYRz0oc8Ho/hWVO1OIqI=";
+      };
+    }))
+
     (writeShellApplication {
       name = "vcluster-shell";
       runtimeInputs = [ kubectl coreutils gnugrep gnused ];
